@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>Brain Tumour Classification — EfficientNetB0 MRI Classifier</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1A" />
+      <stop offset="100%" stop-color="#141C2E" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#283550" stroke-width="2" />
+
+  <g transform="translate(64, 68)">
+    <rect x="0" y="0" width="286" height="36" rx="18" fill="#162138" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="143" y="24" text-anchor="middle" fill="#7DD3FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">MEDICAL IMAGING CNN</text>
+
+    <text x="0" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Brain MRI AI</text>
+
+    <text x="0" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">4-class brain tumour MRI classification using</text>
+    <text x="0" y="194" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400">EfficientNetB0 transfer learning and Streamlit.</text>
+
+    <g transform="translate(0, 236)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">
+      <rect x="0" y="0" width="160" height="38" rx="10" fill="#162138" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="80" y="25" text-anchor="middle" fill="#7DD3FC">EfficientNetB0</text>
+
+      <rect x="174" y="0" width="152" height="38" rx="10" fill="#162138" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="250" y="25" text-anchor="middle" fill="#FCD34D">TensorFlow</text>
+
+      <rect x="340" y="0" width="136" height="38" rx="10" fill="#162138" stroke="#10B981" stroke-width="1.5" />
+      <text x="408" y="25" text-anchor="middle" fill="#6EE7B7">Streamlit</text>
+    </g>
+  </g>
+
+  <g transform="translate(656, 48)">
+    <rect x="0" y="0" width="480" height="324" rx="20" fill="#0F1626" stroke="#283550" stroke-width="2" />
+    <text x="28" y="40" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">4-CLASS MRI OUTPUT</text>
+    <line x1="0" y1="60" x2="480" y2="60" stroke="#283550" stroke-width="1.5" />
+
+    <g transform="translate(28, 84)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">
+      <rect x="0" y="0" width="204" height="72" rx="12" fill="#162138" stroke="#F59E0B" stroke-width="1.5" />
+      <text x="16" y="30" fill="#FCD34D" font-weight="700">Glioma</text>
+      <text x="16" y="56" fill="#CBD5E1">Sample MRI x2</text>
+
+      <rect x="220" y="0" width="204" height="72" rx="12" fill="#162138" stroke="#A78BFA" stroke-width="1.5" />
+      <text x="236" y="30" fill="#C4B5FD" font-weight="700">Meningioma</text>
+      <text x="236" y="56" fill="#CBD5E1">Sample MRI x2</text>
+
+      <rect x="0" y="88" width="204" height="72" rx="12" fill="#162138" stroke="#38BDF8" stroke-width="1.5" />
+      <text x="16" y="118" fill="#7DD3FC" font-weight="700">Pituitary</text>
+      <text x="16" y="144" fill="#CBD5E1">Sample MRI x2</text>
+
+      <rect x="220" y="88" width="204" height="72" rx="12" fill="#162138" stroke="#10B981" stroke-width="1.5" />
+      <text x="236" y="118" fill="#6EE7B7" font-weight="700">No Tumor</text>
+      <text x="236" y="144" fill="#CBD5E1">Sample MRI x2</text>
+    </g>
+
+    <line x1="0" y1="270" x2="480" y2="270" stroke="#283550" stroke-width="1.5" />
+    <text x="28" y="302" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="600">224×224 RGB · efficientnet.weights.h5</text>
+  </g>
+</svg>
